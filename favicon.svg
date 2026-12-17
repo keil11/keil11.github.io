@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Hongyi Jiang Monogram">
+  <style>
+    .bg { fill: #18181b; }
+    .fg { fill: #faf9f6; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #f1f2f4; }
+      .fg { fill: #111214; }
+    }
+  </style>
+  <rect class="bg" width="64" height="64" rx="12" />
+  <text class="fg" x="32" y="42" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="600" letter-spacing="-0.5">HJ</text>
+</svg>

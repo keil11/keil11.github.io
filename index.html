@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hongyi Jiang — Shenzhen University of Advanced Technology</title>
+  <meta
+    name="description"
+    content="Academic homepage of Hongyi Jiang, Undergraduate Student at the Faculty of Computer Science and Artificial Intelligence, Shenzhen University of Advanced Technology (SUAT). Research interests: NLP, LLMs, AI Agents, IR, RAG, Machine Learning, and Embodied AI & Robotics."
+  />
+  <meta name="author" content="Hongyi Jiang (蒋弘毅)" />
+  <meta
+    name="keywords"
+    content="Hongyi Jiang, 蒋弘毅, Shenzhen University of Advanced Technology, SUAT, Natural Language Processing, Large Language Models, AI Agents, Information Retrieval, RAG, Machine Learning, Embodied AI"
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://keil11.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Open Graph / Academic Profile Metadata -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Hongyi Jiang" />
+  <meta property="og:title" content="Hongyi Jiang — Shenzhen University of Advanced Technology" />
+  <meta
+    property="og:description"
+    content="Undergraduate Student at the Faculty of Computer Science and Artificial Intelligence, Shenzhen University of Advanced Technology (SUAT). Research interests in NLP, LLMs, AI Agents, IR, RAG, Machine Learning, and Embodied AI & Robotics."
+  />
+  <meta property="og:url" content="https://keil11.github.io/" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="zh_CN" />
+  <meta property="profile:first_name" content="Hongyi" />
+  <meta property="profile:last_name" content="Jiang" />
+  <meta property="profile:username" content="keil11" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Hongyi Jiang — Shenzhen University of Advanced Technology" />
+  <meta
+    name="twitter:description"
+    content="Undergraduate Student at SUAT. Research interests: NLP, LLMs, AI Agents, Information Retrieval, RAG, Machine Learning, and Embodied AI & Robotics."
+  />
+
+  <!-- Typography (graceful instant system-font fallback via display=swap) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;450;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Theme bootstrap before first paint to prevent flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("hj_academic_theme");
+        var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (dark ? "dark" : "light"));
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles/main.css" />
+
+  <!-- Schema.org Structured Data for Academic Search & Verification -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://keil11.github.io/",
+      "name": "Hongyi Jiang — Personal Academic Homepage",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Hongyi Jiang",
+        "alternateName": "蒋弘毅",
+        "givenName": "Hongyi",
+        "familyName": "Jiang",
+        "jobTitle": "Undergraduate Student",
+        "email": "mailto:suat24000165@stu.suat-sz.edu.cn",
+        "url": "https://keil11.github.io/",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Shenzhen University of Advanced Technology",
+          "alternateName": "深圳理工大学",
+          "department": {
+            "@type": "Organization",
+            "name": "Faculty of Computer Science and Artificial Intelligence",
+            "alternateName": "计算机科学与人工智能学院"
+          }
+        },
+        "sameAs": [
+          "https://github.com/keil11",
+          "https://orcid.org/0009-0007-7867-5074"
+        ],
+        "knowsAbout": [
+          "Natural Language Processing",
+          "Large Language Models",
+          "AI Agents",
+          "Information Retrieval",
+          "Retrieval-Augmented Generation",
+          "Machine Learning",
+          "Embodied AI and Robotics"
+        ]
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-inner">
+        <a id="site-brand" class="site-brand" href="#top">Hongyi Jiang</a>
+
+        <div class="nav-right">
+          <nav aria-label="Primary navigation">
+            <ul id="nav-links" class="nav-links">
+              <li><a href="#about" data-nav-target="about">About</a></li>
+              <li><a href="#education" data-nav-target="education">Education</a></li>
+              <li><a href="#research" data-nav-target="research">Research</a></li>
+              <li><a href="#projects" data-nav-target="projects">Projects</a></li>
+              <li><a href="#contact" data-nav-target="contact">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="nav-controls">
+            <button id="lang-toggle" type="button" class="control-btn" aria-label="Switch language to Chinese">
+              中文
+            </button>
+            <button id="theme-toggle" type="button" class="control-btn control-btn--icon" aria-label="Switch color theme">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+              </svg>
+            </button>
+            <button
+              id="menu-toggle"
+              type="button"
+              class="control-btn control-btn--icon menu-toggle"
+              aria-label="Toggle navigation menu"
+              aria-expanded="false"
+              aria-controls="mobile-nav"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <line x1="4" y1="7" x2="20" y2="7" />
+                <line x1="4" y1="12" x2="20" y2="12" />
+                <line x1="4" y1="17" x2="20" y2="17" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <div class="container">
+        <ul id="mobile-nav-list" class="mobile-nav-list">
+          <li><a href="#about" data-nav-target="about">About</a></li>
+          <li><a href="#education" data-nav-target="education">Education</a></li>
+          <li><a href="#research" data-nav-target="research">Research</a></li>
+          <li><a href="#projects" data-nav-target="projects">Projects</a></li>
+          <li><a href="#contact" data-nav-target="contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero / Static SSR-ready Academic Identity for OpenReview & Search Crawlers -->
+    <section id="top" class="hero" aria-label="Academic Identity">
+      <div class="container">
+        <div id="hero-layout" class="hero-layout">
+          <div class="hero-content">
+            <div class="hero-name-row">
+              <h1 class="hero-title">Hongyi Jiang</h1>
+              <span class="hero-alt-name">蒋弘毅</span>
+            </div>
+            <p class="hero-affiliation">
+              <span class="hero-affiliation-line hero-role">Undergraduate Student</span>
+              <span class="hero-affiliation-line">Faculty of Computer Science and Artificial Intelligence</span>
+              <span class="hero-affiliation-line">Shenzhen University of Advanced Technology (SUAT)</span>
+            </p>
+            <div class="hero-meta-grid">
+              <div class="email-row">
+                <span class="email-label">Email</span>
+                <span class="email-value-group">
+                  <a class="email-address" href="mailto:suat24000165@stu.suat-sz.edu.cn">suat24000165@stu.suat-sz.edu.cn</a>
+                </span>
+              </div>
+              <div class="profile-links">
+                <a class="profile-link" href="https://github.com/keil11" target="_blank" rel="noopener noreferrer">
+                  GitHub <span class="profile-link-sub">@keil11</span>
+                </a>
+                <a class="profile-link" href="https://orcid.org/0009-0007-7867-5074" target="_blank" rel="noopener noreferrer">
+                  ORCID <span class="profile-link-sub">0009-0007-7867-5074</span>
+                </a>
+                <span class="profile-status">CV (Coming Soon)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me & Research Interests -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="about-heading" class="section-title">About Me</h2>
+        </div>
+        <div id="about-prose" class="prose">
+          <p>
+            I am an undergraduate student at the Faculty of Computer Science and Artificial Intelligence,
+            Shenzhen University of Advanced Technology (SUAT), enrolled since September 2024.
+          </p>
+          <p>
+            My research interests span Natural Language Processing, Large Language Models, AI Agents,
+            Information Retrieval, Retrieval-Augmented Generation, Machine Learning, and Embodied AI &amp; Robotics.
+            Previously, I worked on embodied autonomous wall-climbing robots and UAV systems across flight control,
+            multi-sensor fusion, mechanical design, and flight validation, and I am currently focusing on NLP, LLMs,
+            and agentic systems.
+          </p>
+        </div>
+
+        <div class="interests-block">
+          <h3 id="interests-heading" class="subheading">Research Interests</h3>
+          <ul id="interests-list" class="tag-list">
+            <li class="tag">Natural Language Processing</li>
+            <li class="tag">Large Language Models</li>
+            <li class="tag">AI Agents</li>
+            <li class="tag">Information Retrieval</li>
+            <li class="tag">Retrieval-Augmented Generation</li>
+            <li class="tag">Machine Learning</li>
+            <li class="tag">Embodied AI &amp; Robotics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- News (auto-hidden when empty) -->
+    <section id="news" class="section" aria-labelledby="news-heading" hidden>
+      <div class="container">
+        <div class="section-header">
+          <h2 id="news-heading" class="section-title">News</h2>
+        </div>
+        <div id="news-list" class="compact-list"></div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="education-heading" class="section-title">Education</h2>
+        </div>
+        <div id="education-list" class="entry-list">
+          <article class="entry-row">
+            <div class="entry-period">Sept. 2024 – Present</div>
+            <div class="entry-body">
+              <h3 class="entry-title">Shenzhen University of Advanced Technology (SUAT)</h3>
+              <p class="entry-subtitle">
+                Undergraduate Student · Faculty of Computer Science and Artificial Intelligence
+              </p>
+              <p class="entry-location">Shenzhen, China</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Experience -->
+    <section id="research" class="section" aria-labelledby="research-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="research-heading" class="section-title">Research Experience</h2>
+        </div>
+        <div id="research-list" class="entry-list">
+          <article class="entry-row">
+            <div class="entry-period">Ongoing</div>
+            <div class="entry-body">
+              <h3 class="entry-title">Natural Language Processing &amp; Large Language Models Research</h3>
+              <p class="entry-subtitle">
+                Undergraduate Researcher <span class="entry-meta-muted"> · Shenzhen University of Advanced Technology</span>
+              </p>
+              <p class="entry-desc">
+                Conducting research and exploration in Natural Language Processing, Large Language Models, AI Agents, and Retrieval-Augmented Generation.
+              </p>
+            </div>
+          </article>
+          <article class="entry-row">
+            <div class="entry-period">Jan. 2025 – Sept. 2026</div>
+            <div class="entry-body">
+              <h3 class="entry-title">Embodied Autonomous Wall-Climbing Robot &amp; UAV Systems</h3>
+              <p class="entry-subtitle">
+                Undergraduate Researcher <span class="entry-meta-muted"> · Shenzhen University of Advanced Technology</span>
+              </p>
+              <p class="entry-desc">
+                Participated in embodied autonomous wall-climbing robot and unmanned aerial vehicle development, responsible for flight control development, multi-sensor fusion, mechanical structure design, and flight testing and validation.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Projects -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="projects-heading" class="section-title">Selected Projects</h2>
+        </div>
+        <div id="projects-list" class="project-list">
+          <article class="project-item">
+            <div class="project-top">
+              <div class="project-title-group">
+                <h3 class="project-title">Intellectual Property Agent</h3>
+                <span class="status-badge">Research Project</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <ul class="tag-list">
+                <li class="tag tag--mono">AI Agents</li>
+                <li class="tag tag--mono">LLMs</li>
+                <li class="tag tag--mono">Information Retrieval</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications (auto-hidden when empty) -->
+    <section id="publications" class="section" aria-labelledby="publications-heading" hidden>
+      <div class="container">
+        <div class="section-header">
+          <h2 id="publications-heading" class="section-title">Publications</h2>
+        </div>
+        <div id="publications-list" class="pub-list"></div>
+      </div>
+    </section>
+
+    <!-- Honors & Awards (auto-hidden when empty) -->
+    <section id="honors" class="section" aria-labelledby="honors-heading" hidden>
+      <div class="container">
+        <div class="section-header">
+          <h2 id="honors-heading" class="section-title">Honors &amp; Awards</h2>
+        </div>
+        <div id="honors-list" class="compact-list"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="contact-heading" class="section-title">Contact</h2>
+        </div>
+        <dl id="contact-grid" class="contact-grid">
+          <dt>Name</dt>
+          <dd>Hongyi Jiang (蒋弘毅)</dd>
+          <dt>Affiliation</dt>
+          <dd>Faculty of Computer Science and Artificial Intelligence, Shenzhen University of Advanced Technology (SUAT)</dd>
+          <dt>Email</dt>
+          <dd><a class="email-address" href="mailto:suat24000165@stu.suat-sz.edu.cn">suat24000165@stu.suat-sz.edu.cn</a></dd>
+          <dt>GitHub</dt>
+          <dd><a href="https://github.com/keil11" target="_blank" rel="noopener noreferrer">https://github.com/keil11</a></dd>
+          <dt>ORCID</dt>
+          <dd><a href="https://orcid.org/0009-0007-7867-5074" target="_blank" rel="noopener noreferrer">https://orcid.org/0009-0007-7867-5074</a></dd>
+          <dt>CV</dt>
+          <dd><span class="entry-meta-muted">A downloadable PDF curriculum vitae will be published here soon.</span></dd>
+        </dl>
+        <p id="contact-note" class="contact-note">
+          The institutional email address above is my primary contact for academic correspondence, OpenReview verification, and research inquiries.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span id="footer-copy">© 2026 Hongyi Jiang · Shenzhen, China</span>
+        <span id="footer-updated" class="footer-meta">Last updated: December 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Future Project Images -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <div class="lightbox-dialog">
+      <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+      <div class="lightbox-bar">
+        <span id="lightbox-caption"></span>
+        <button id="lightbox-close" type="button" class="control-btn">ESC</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/site-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
